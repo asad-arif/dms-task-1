@@ -1,0 +1,49 @@
+{
+  "_note": "rows = number of slots per row, top row first. Row/slot numbers on the machine start at 1.",
+  "types": {
+    "TOUCH_36": {
+      "label": "Touch 6x6",
+      "kind": "touchscreen",
+      "rows": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "BUTTON_35": {
+      "label": "Button 7x5",
+      "kind": "push_button",
+      "rows": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    "GLASS_5R": {
+      "label": "Glass front 5 rows (irregular)",
+      "kind": "glass_front_keypad",
+      "rows": [
+        8,
+        8,
+        8,
+        7,
+        6
+      ]
+    },
+    "SPIRAL_40": {
+      "label": "Spiral 4x10",
+      "kind": "spiral",
+      "rows": [
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  }
+}

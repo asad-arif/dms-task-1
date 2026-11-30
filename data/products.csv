@@ -1,0 +1,51 @@
+product_id,brand,variant,pack_size,manufacturer,category,price_eur
+ZAS-100111,Aurora,Red,20,CLIENT,cigarettes,7.4
+ZAS-100151,Aurora,Silver,20,CLIENT,cigarettes,7.0
+ZAS-100186,Nordwind,Red,20,CLIENT,cigarettes,7.2
+ZAS-100223,Nordwind,Menthol,20,CLIENT,cigarettes,7.0
+ZAS-100247,Velvet,Gold,23,CLIENT,cigarettes,7.7
+ZAS-100271,Velvet,Silver,20,CLIENT,cigarettes,6.4
+ZAS-100280,Velvet,Red,23,CLIENT,cigarettes,7.7
+ZAS-100307,Lumen,Menthol,23,CLIENT,cigarettes,7.3
+ZAS-100345,Lumen,Menthol,20,CLIENT,cigarettes,6.8
+ZAS-100352,Lumen,Silver,23,CLIENT,cigarettes,7.3
+ZAS-100369,Lumen,Silver,20,CLIENT,cigarettes,6.8
+ZAS-100378,Lumen,Red,20,CLIENT,cigarettes,7.0
+ZAS-100394,Belmont,Gold,23,COMP_A,cigarettes,8.3
+ZAS-100407,Belmont,Silver,20,COMP_A,cigarettes,7.2
+ZAS-100439,Belmont,Red,20,COMP_A,cigarettes,7.0
+ZAS-100459,Belmont,Red,23,COMP_A,cigarettes,8.3
+ZAS-100487,Cobalt,Silver,23,COMP_A,cigarettes,7.7
+ZAS-100526,Cobalt,Red,20,COMP_A,cigarettes,7.4
+ZAS-100560,Cobalt,Gold,20,COMP_A,cigarettes,7.0
+ZAS-100600,Falcon,Blue,23,COMP_A,cigarettes,7.9
+ZAS-100626,Falcon,Blue,20,COMP_A,cigarettes,6.6
+ZAS-100634,Falcon,Silver,23,COMP_A,cigarettes,7.3
+ZAS-100647,Falcon,Red,20,COMP_A,cigarettes,7.4
+ZAS-100674,Falcon,Gold,20,COMP_A,cigarettes,7.0
+ZAS-100698,Granite,Menthol,20,COMP_B,cigarettes,6.4
+ZAS-100719,Granite,Menthol,23,COMP_B,cigarettes,7.9
+ZAS-100722,Granite,Silver,23,COMP_B,cigarettes,8.3
+ZAS-100757,Granite,Gold,23,COMP_B,cigarettes,7.3
+ZAS-100779,Granite,Gold,20,COMP_B,cigarettes,7.4
+ZAS-100805,Granite,Red,20,COMP_B,cigarettes,6.6
+ZAS-100842,Granite,Red,23,COMP_B,cigarettes,8.1
+ZAS-100852,Harbor,Menthol,20,COMP_B,cigarettes,6.8
+ZAS-100858,Harbor,Silver,20,COMP_B,cigarettes,6.6
+ZAS-100869,Ivory,Red,20,COMP_B,cigarettes,7.4
+ZAS-100888,Ivory,Gold,20,COMP_B,cigarettes,7.2
+ZAS-100919,Juniper,Blue,23,COMP_C,cigarettes,8.1
+ZAS-100937,Juniper,Menthol,20,COMP_C,cigarettes,6.6
+ZAS-100941,Juniper,Silver,23,COMP_C,cigarettes,8.1
+ZAS-100944,Juniper,Gold,20,COMP_C,cigarettes,6.4
+ZAS-100950,Juniper,Gold,23,COMP_C,cigarettes,7.5
+ZAS-100970,Kestrel,Red,20,COMP_C,cigarettes,7.4
+ZAS-101007,Kestrel,Silver,20,COMP_C,cigarettes,6.6
+ZAS-101046,Aurora Sticks,Amber,20,CLIENT,heated_tobacco,6.0
+ZAS-101085,Aurora Sticks,Teal,20,CLIENT,heated_tobacco,6.0
+ZAS-101118,Belmont Heat,Amber,20,COMP_A,heated_tobacco,6.0
+ZAS-101136,Belmont Heat,Teal,20,COMP_A,heated_tobacco,6.0
+ZAS-101169,Nordwind Pouch,Amber,20,CLIENT,nicotine_pouch,6.5
+ZAS-101198,Nordwind Pouch,Teal,20,CLIENT,nicotine_pouch,6.5
+ZAS-101213,Kestrel Pouch,Amber,20,COMP_C,nicotine_pouch,6.5
+ZAS-101222,Kestrel Pouch,Teal,20,COMP_C,nicotine_pouch,6.5
